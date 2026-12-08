@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d364dfa3d48c5634a9bc6814fc843995, type: 3}
+  m_Name: DefaultWeaponStats
+  m_EditorClassIdentifier: Assembly-CSharp::FiringRange.WeaponStatsConfig
+  damage:
+    atZero: 15
+    atOne: 90
+  roundsPerMinute:
+    atZero: 120
+    atOne: 900
+  magazine:
+    atZero: 8
+    atOne: 60
+  adsTime:
+    atZero: 0.55
+    atOne: 0.1
+  recoilMultiplier:
+    atZero: 1.6
+    atOne: 0.25
+  zoom:
+    atZero: 1.5
+    atOne: 6
+  defaults:
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  coupling:
+  - 0
+  - -0.5
+  - -0.3
+  - 0
+  - -0.4
+  - 0
+  - -0.4
+  - 0
+  - 0
+  - 0
+  - -0.6
+  - 0
+  - 0
+  - 0
+  - 0
+  - -0.5
+  - -0.2
+  - 0
+  - -0.2
+  - 0
+  - -0.4
+  - 0
+  - -0.2
+  - -0.4
+  - -0.3
+  - -0.4
+  - 0
+  - -0.3
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - -0.6
+  - -0.3
+  - 0
